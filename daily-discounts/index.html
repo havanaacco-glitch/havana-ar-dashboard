@@ -61,4 +61,4 @@ function renderTable(){
 }
 function renderWa(){const dr=daily.filter(x=>x.date===currentDate).sort((a,b)=>b.net-a.net);let t='📊 *تقرير خصومات فروع هافانا*\n📅 '+currentDate+'\n\n';dr.forEach(x=>t+='• *'+x.branch+'*: '+money(x.net)+' ر.س | '+x.customers+' عميل | '+x.movements+' حركة\n');t+='\n💰 *إجمالي صافي خصم اليوم: '+money(dr.reduce((s,x)=>s+x.net,0))+' ر.س شامل الضريبة*';document.getElementById("wa").innerText=t}
 function renderAll(){renderKpis();renderFilters();renderTable();renderWa()}renderAll();
-</script><div style="text-align:center;font-size:9px;color:#9aa6b5;padding:6px">Dashboard build: 2026-12-23-daily-22-v1</div></body></html>
+</script><div style="text-align:center;font-size:9px;color:#9aa6b5;padding:6px">Dashboard build: 2026-12-23-daily-22-v1</div><!-- deploy-trigger:2026-12-23T12:16 --></body></html>
